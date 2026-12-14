@@ -9,7 +9,7 @@
     "refresh": "node refresh.js"
   },
   "dependencies": {
-    "chokidar": "^6.0.0",
+    "chokidar": "^6.0.1",
     "serialport": "^13.0.0"
   },
   "engines": {
